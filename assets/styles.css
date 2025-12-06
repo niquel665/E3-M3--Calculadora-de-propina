@@ -1,0 +1,9 @@
+*{
+    background-color: rgb(250, 149, 109);
+}
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
